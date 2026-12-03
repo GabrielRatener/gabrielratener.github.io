@@ -80,6 +80,10 @@ ul.beehive {
   list-style-image: url("./images/beehive.png");
 }
 
+ul.hollow-star {
+  list-style-image: url("./images/hollow-star.png");
+}
+
 ul.spaced > li {
   margin-top: 15px;
   margin-bottom: 15px;
